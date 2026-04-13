@@ -1,0 +1,74 @@
+div {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 8px;
+    margin: 8px 0;
+    width: 250px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+select{
+    padding: 8px;
+    margin: 8px 0;
+    width: 230px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+
+button {
+    color: black;
+    padding: 8px 16px;
+    background-color: lightgreen;
+    border: none;
+    border-radius: 4px;
+}
+button:hover{
+    color: white;
+    background-color: green;
+}
+
+table {
+    border-collapse: collapse;
+    width: 50%;
+    margin-top: 20px;
+}
+
+th, td {
+    border: 1px solid #333;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.red {
+    background-color: red;
+    color: white;
+}
+
+.green {
+    background-color: green;
+    color: white;
+}
+
+.blue {
+    background-color: blue;
+    color: white;
+}
+
+nav{
+    font-size: 28px;
+    display: flex;
+    justify-content: space-around;
+}
