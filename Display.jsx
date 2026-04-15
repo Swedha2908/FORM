@@ -16,7 +16,7 @@ export default function Display() {
 
             <tbody>
                 {user?.map((item, index) => (
-                    <tr key={index} ClassName={item.color.toLowerCase()}>
+                    <tr key={index} className={item.color.toLowerCase()}>
                         <td>{item.name}</td>
                         <td>{item.email}</td>
                         <td>{item.color}</td>
